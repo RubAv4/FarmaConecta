@@ -1,0 +1,8 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+.bg-hero {
+  background: radial-gradient(1200px 600px at 65% 30%, #7adbcf10 0%, transparent 60%),
+              linear-gradient(90deg, #d9f3ef 0%, #14b8a6 55%);
+}
